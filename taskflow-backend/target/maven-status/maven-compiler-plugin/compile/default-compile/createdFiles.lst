@@ -1,0 +1,6 @@
+com\example\taskflow\service\TaskServiceImpl.class
+com\example\taskflow\entity\Task.class
+com\example\taskflow\TaskflowApplication.class
+com\example\taskflow\controller\TaskController.class
+com\example\taskflow\repository\TaskRepository.class
+com\example\taskflow\service\TaskService.class
